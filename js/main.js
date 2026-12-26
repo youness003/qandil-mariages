@@ -55,8 +55,13 @@
   }
 
   // Position de départ : haut de page, sauf si l'URL vise une section.
+  function hashTarget() {
+    if (location.hash.length < 2) return null;
+    // Une adresse mal formée (« #% ») ferait échouer decodeURIComponent et figerait la page.
+    try { return document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return null; }
+  }
   function start() {
-    var t = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var t = hashTarget();
     if (lenis) lenis.resize();
     if (t) Q.scrollTo(t, { immediate: true });
     else if (!started) window.scrollTo(0, 0);

@@ -42,6 +42,10 @@ Tout est dans `js/config.js` : marque, numéro WhatsApp, messages et mode du her
 
 Le fichier `hero.mp4` n'est pas fourni. S'il manque, ou si le navigateur n'a pas `VideoDecoder`, le site revient seul aux images fixes. Sans WebGL, il utilise un fondu CSS.
 
+## Sécurité
+
+`vercel.json` envoie une Content-Security-Policy stricte. Le petit script en ligne de `index.html` y est autorisé par son empreinte SHA-256 : si vous le modifiez, recalculez-la. Tout nouveau service externe doit aussi y être ajouté.
+
 ## Images
 
 Le hero, la galerie, `process-4` et `band` viennent d'images générées par IA. `process-1`, `process-2` et `process-3` sont des photos libres d'Unsplash, recadrées et réétalonnées. Auteurs, liens et licences : [CREDITS.md](CREDITS.md).
