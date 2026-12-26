@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qandil — Mariages au Maroc</title>
+<meta name="description" content="Qandil dessine, monte et allume votre mariage, partout au Maroc : riads, palmeraies, salles des fêtes et terrasses sur l’océan. Une seule équipe, du croquis au jour J.">
+<meta name="theme-color" content="#0D1914">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="Qandil">
+<meta property="og:title" content="Qandil — Mariages au Maroc">
+<meta property="og:description" content="Un croquis de patio vide qui devient une nuit de mariage, au fil du défilement.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Patio de riad dressé pour un mariage, éclairé par des lanternes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&amp;family=Figtree:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="assets/hero-sketch.webp" type="image/webp" fetchpriority="high">
+</head>
+<body>
+
+<a class="skip" href="#proof">Aller au contenu</a>
+
+<nav class="nav" aria-label="Navigation principale">
+  <a class="nav-logo" href="#hero" aria-label="Qandil, retour en haut">
+    <svg viewBox="0 0 24 32" width="18" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="2.6" r="1.6"/><path d="M12 4.2v2.6M7.5 11c0-2.600 2-4.200 4.500-4.200s4.500 1.600 4.500 4.200M6 11h12l1.500 3.200v8L18 25.500H6L4.500 22.200v-8zM9.500 11 8.600 14.200v8l.9 3.300M14.500 11l.9 3.200v8l-.9 3.300M8.500 25.500 10 28.500h4l1.500-3M12 28.500V31"/><path d="M12 16.200c1.500 1.700 1.500 3.900 0 4.500-1.500-.6-1.500-2.800 0-4.500z" stroke="#E2A63B"/>
+    </svg>
+  </a>
+  <a class="nav-link" href="#process">Étapes</a>
+  <a class="nav-link" href="#proof">Services</a>
+  <a class="nav-link nav-keep" href="#gallery">Réalisations</a>
+  <a class="nav-link" href="#band">Contact</a>
+  <a class="nav-cta" data-wa href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20demander%20un%20devis%20pour%20mon%20mariage." target="_blank" rel="noopener">Demander un devis</a>
+</nav>
+
+<main>
+
+<!-- ───────── Hero ───────── -->
+<section id="hero" aria-label="Accueil">
+  <div class="hero-frame">
+    <div class="hero-media" aria-hidden="true">
+      <img id="heroSketch" src="assets/hero-sketch.webp" alt="" width="2560" height="1097" fetchpriority="high" decoding="async">
+      <img id="heroLit" src="assets/hero-lit.webp" alt="" width="2560" height="1097" decoding="async">
+      <canvas id="heroCanvas"></canvas>
+    </div>
+    <div class="hero-paper" aria-hidden="true"></div>
+    <div class="hero-dusk" aria-hidden="true"></div>
+    <div class="hero-night" aria-hidden="true"></div>
+
+    <div class="copy copy-a" id="copyA">
+      <p class="copy-p">Nous dessinons, montons et allumons votre mariage, partout au Maroc. Une seule équipe, du premier croquis à la dernière lanterne.</p>
+      <h1 class="copy-h" data-split><span class="ln ln-1">Un patio vide,</span> <span class="ln ln-2">une idée —</span></h1>
+    </div>
+
+    <div class="copy copy-b" id="copyB">
+      <p class="copy-p">De la première rencontre au départ des invités, la même équipe reste à vos côtés.</p>
+      <h2 class="copy-h" data-split><span class="ln ln-1">— et une nuit</span> <span class="ln ln-2">qu’on n’oublie pas.</span></h2>
+      <div class="copy-act">
+        <a class="btn btn-acc" data-wa href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20demander%20un%20devis%20pour%20mon%20mariage." target="_blank" rel="noopener">Demander un devis</a>
+        <a class="tlink" href="#gallery">Voir nos mariages</a>
+      </div>
+    </div>
+
+    <canvas id="reveal" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<!-- ───────── Preuves ───────── -->
+<section id="proof" class="dark" aria-labelledby="proofT">
+  <h2 id="proofT" class="h64 mask" data-rv>
+    <span class="ml"><span>Dessiné, monté,</span></span>
+    <span class="ml dim"><span>et allumé <b>ce soir.</b></span></span>
+  </h2>
+  <p class="lead rv" data-rv>Riads, palmeraies, salles des fêtes, terrasses sur l’océan&nbsp;: nous nous adaptons au lieu, à la famille et aux traditions.</p>
+  <dl class="stats">
+    <div class="stat rv" data-rv style="--d:.15s"><dt>Mariages célébrés</dt><dd>140+</dd></div>
+    <div class="stat rv" data-rv style="--d:.23s"><dt>D’expérience</dt><dd>11 ans</dd></div>
+    <div class="stat rv" data-rv style="--d:.31s"><dt>Au Maroc</dt><dd>6 villes</dd></div>
+    <div class="stat rv" data-rv style="--d:.39s"><dt>Du croquis au jour J</dt><dd>1 équipe</dd></div>
+  </dl>
+</section>
+
+<!-- ───────── Réalisations ───────── -->
+<section id="gallery" class="dark" aria-labelledby="galleryT">
+  <div class="g-frame">
+    <h2 id="galleryT" class="sr">Réalisations</h2>
+
+    <article class="slide" data-name="Patio Émeraude">
+      <div class="s-text">
+        <p class="s-num">Projet 01 / 04</p>
+        <h3 class="s-title"><span class="st">Patio</span> <span class="st">Émeraude</span></h3>
+        <p class="s-guests"><span class="s-lab">Invités</span> <span class="s-val">180</span></p>
+        <p class="s-p">Un riad fermé pour une nuit, cent lanternes de laiton et une longue table autour de la fontaine.</p>
+        <a class="tlink" data-wa="Patio Émeraude" href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20un%20mariage%20comme%20%C2%AB%20Patio%20%C3%89meraude%20%C2%BB.%20Pouvons-nous%20en%20parler%20%3F" target="_blank" rel="noopener">Un mariage comme celui-ci</a>
+      </div>
+      <div class="s-card"><img src="assets/gallery-1.webp" alt="Patio de riad la nuit : longue table dressée, lanternes de laiton et zellige émeraude" width="1600" height="1200" loading="lazy" decoding="async"></div>
+    </article>
+
+    <article class="slide" data-name="Palmeraie Dorée">
+      <div class="s-text">
+        <p class="s-num">Projet 02 / 04</p>
+        <h3 class="s-title"><span class="st">Palmeraie</span> <span class="st">Dorée</span></h3>
+        <p class="s-guests"><span class="s-lab">Invités</span> <span class="s-val">350</span></p>
+        <p class="s-p">Un dîner sous les palmiers, guirlandes et lin clair, du coucher du soleil jusqu’au thé.</p>
+        <a class="tlink" data-wa="Palmeraie Dorée" href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20un%20mariage%20comme%20%C2%AB%20Palmeraie%20Dor%C3%A9e%20%C2%BB.%20Pouvons-nous%20en%20parler%20%3F" target="_blank" rel="noopener">Un mariage comme celui-ci</a>
+      </div>
+      <div class="s-card"><img src="assets/gallery-2.webp" alt="Dîner de mariage dans une palmeraie au crépuscule, guirlandes lumineuses et tables en lin" width="1600" height="1200" loading="lazy" decoding="async"></div>
+    </article>
+
+    <article class="slide" data-name="Grande Salle">
+      <div class="s-text">
+        <p class="s-num">Projet 03 / 04</p>
+        <h3 class="s-title"><span class="st">Grande</span> <span class="st">Salle</span></h3>
+        <p class="s-guests"><span class="s-lab">Invités</span> <span class="s-val">500</span></p>
+        <p class="s-p">Plâtre sculpté, scène florale blanche et une entrée pensée pour l’amariya.</p>
+        <a class="tlink" data-wa="Grande Salle" href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20un%20mariage%20comme%20%C2%AB%20Grande%20Salle%20%C2%BB.%20Pouvons-nous%20en%20parler%20%3F" target="_blank" rel="noopener">Un mariage comme celui-ci</a>
+      </div>
+      <div class="s-card"><img src="assets/gallery-3.webp" alt="Grande salle marocaine en plâtre sculpté, scène florale blanche et deux fauteuils ornés" width="1600" height="1200" loading="lazy" decoding="async"></div>
+    </article>
+
+    <article class="slide" data-name="Terrasse Océan">
+      <div class="s-text">
+        <p class="s-num">Projet 04 / 04</p>
+        <h3 class="s-title"><span class="st">Terrasse</span> <span class="st">Océan</span></h3>
+        <p class="s-guests"><span class="s-lab">Invités</span> <span class="s-val">120</span></p>
+        <p class="s-p">Un mariage intime face à l’Atlantique, voiles blancs et bougies à l’abri du vent.</p>
+        <a class="tlink" data-wa="Terrasse Océan" href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20un%20mariage%20comme%20%C2%AB%20Terrasse%20Oc%C3%A9an%20%C2%BB.%20Pouvons-nous%20en%20parler%20%3F" target="_blank" rel="noopener">Un mariage comme celui-ci</a>
+      </div>
+      <div class="s-card"><img src="assets/gallery-4.webp" alt="Terrasse de mariage face à l’Atlantique au coucher du soleil, voiles blancs et bougies" width="1600" height="1200" loading="lazy" decoding="async"></div>
+    </article>
+
+    <button class="g-btn g-prev" type="button" aria-label="Projet précédent"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="g-btn g-next" type="button" aria-label="Projet suivant"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="g-line" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<!-- ───────── Étapes ───────── -->
+<section id="process" class="dark" aria-labelledby="processT">
+  <h2 id="processT" class="h60 mask" data-rv>
+    <span class="ml"><span>Une cour vide devient une fête,</span></span>
+    <span class="ml dim"><span>une <b>étape à la fois.</b></span></span>
+  </h2>
+  <div class="p-grid">
+    <div class="p-stages">
+      <article class="stage" data-img="assets/process-1.webp" data-cap="Étape 01|Rencontre" data-alt="Carnet, échantillons de tissu et thé à la menthe sur une table en zellige">
+        <p class="p-badge rv" data-rv><b>01</b><span>Rencontre</span></p>
+        <h3 class="h46 mask" data-rv><span class="ml"><span>On vous écoute</span></span> <span class="ml"><span>d’abord.</span></span></h3>
+        <p class="p-p rv" data-rv>Votre histoire, vos familles, vos traditions, votre budget. Rien ne se dessine avant d’avoir compris.</p>
+        <ul class="p-list"><li class="rv" data-rv style="--d:.05s">Échange WhatsApp</li><li class="rv" data-rv style="--d:.13s">Visite du lieu</li><li class="rv" data-rv style="--d:.21s">Budget clair</li></ul>
+      </article>
+      <article class="stage" data-img="assets/process-2.webp" data-cap="Étape 02|Croquis" data-alt="Croquis au crayon d’un pavillon de mariage, entouré d’échantillons de couleurs">
+        <p class="p-badge rv" data-rv><b>02</b><span>Croquis</span></p>
+        <h3 class="h46 mask" data-rv><span class="ml"><span>Tout commence</span></span> <span class="ml"><span>sur papier.</span></span></h3>
+        <p class="p-p rv" data-rv>Plan du lieu, couleurs, fleurs et lumières. Vous voyez votre soirée avant qu’elle existe.</p>
+        <ul class="p-list"><li class="rv" data-rv style="--d:.05s">Plan du lieu</li><li class="rv" data-rv style="--d:.13s">Palette &amp; matières</li><li class="rv" data-rv style="--d:.21s">Devis détaillé</li></ul>
+      </article>
+      <article class="stage" data-img="assets/process-3.webp" data-cap="Étape 03|Montage" data-alt="Pavillon en cours d’installation dans le patio, structure en bois, voiles et échelles">
+        <p class="p-badge rv" data-rv><b>03</b><span>Montage</span></p>
+        <h3 class="h46 mask" data-rv><span class="ml"><span>Le patio</span></span> <span class="ml"><span>se transforme.</span></span></h3>
+        <p class="p-p rv" data-rv>Structure, voiles, fleurs, lanternes. Notre équipe installe tout et vérifie chaque détail avant votre arrivée.</p>
+        <ul class="p-list"><li class="rv" data-rv style="--d:.05s">Structure</li><li class="rv" data-rv style="--d:.13s">Fleurs &amp; tissus</li><li class="rv" data-rv style="--d:.21s">Éclairage</li></ul>
+      </article>
+      <article class="stage" data-img="assets/process-4.webp" data-cap="Étape 04|Jour J" data-alt="Le même patio terminé et éclairé la nuit, lanternes allumées">
+        <p class="p-badge rv" data-rv><b>04</b><span>Jour J</span></p>
+        <h3 class="h46 mask" data-rv><span class="ml"><span>Vous profitez,</span></span> <span class="ml"><span>on s’occupe du reste.</span></span></h3>
+        <p class="p-p rv" data-rv>Un coordinateur sur place du premier invité au dernier. Le lendemain, nous démontons tout.</p>
+        <ul class="p-list"><li class="rv" data-rv style="--d:.05s">Coordination</li><li class="rv" data-rv style="--d:.13s">Imprévus gérés</li><li class="rv" data-rv style="--d:.21s">Démontage</li></ul>
+      </article>
+    </div>
+    <div class="p-side">
+      <figure class="p-card">
+        <div class="p-layers"><img src="assets/process-1.webp" alt="Carnet, échantillons de tissu et thé à la menthe sur une table en zellige" width="1600" height="1200" loading="lazy" decoding="async"></div>
+        <figcaption class="p-cap"><span>Étape 01</span><b>Rencontre</b></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Bandeau ───────── -->
+<div class="strip" aria-hidden="true"></div>
+<section id="band" aria-labelledby="bandT">
+  <div class="b-photo" aria-hidden="true"><img src="assets/band.webp" alt="" width="2560" height="1097" loading="lazy" decoding="async"></div>
+  <div class="b-shade" aria-hidden="true"></div>
+  <div class="b-wash" aria-hidden="true"></div>
+  <div class="b-copy">
+    <h2 id="bandT" class="h92 mask" data-rv><span class="ml"><span>Allumons</span></span> <span class="ml"><span>votre nuit</span></span></h2>
+    <div class="b-act rv" data-rv>
+      <a class="btn btn-acc btn-xl" data-wa href="https://wa.me/212660464270?text=Bonjour%20Qandil%2C%20j%E2%80%99aimerais%20demander%20un%20devis%20pour%20mon%20mariage." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <p>Réponse par écrit, sans appel.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot dark">
+  <p class="f-brand">Qandil</p>
+  <ul class="f-nav">
+    <li><a href="#process">Étapes</a></li>
+    <li><a href="#proof">Services</a></li>
+    <li><a href="#gallery">Réalisations</a></li>
+    <li><a href="#band">Contact</a></li>
+  </ul>
+  <p class="f-note">Site de démonstration&nbsp;: marque, chiffres et projets fictifs.</p>
+  <p class="f-by">Réalisé par <a href="https://ynskourri.vercel.app" target="_blank" rel="noopener">YNS</a></p>
+</footer>
+
+<script src="vendor/lenis.min.js" defer></script>
+<script src="js/config.js" defer></script>
+<script src="js/hero.js" defer></script>
+<script src="js/gallery.js" defer></script>
+<script src="js/process.js" defer></script>
+<script src="js/band.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
