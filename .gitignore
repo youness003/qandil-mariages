@@ -1,0 +1,17 @@
+node_modules/
+.vercel
+.env*
+
+# Captures et résultats de test
+test-results/
+playwright-report/
+screenshots/
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Matériel LinkedIn (local)
+linkedin/
