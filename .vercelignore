@@ -1,3 +1,4 @@
 linkedin/
 README.md
 .gitignore
+.env*

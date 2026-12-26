@@ -2,7 +2,7 @@
 
 Site vitrine d'une page pour **Qandil**, un organisateur et décorateur de mariages marocain **fictif** (« qandil » veut dire lanterne). Le croquis d'un patio vide devient, au fil du défilement, une nuit de mariage.
 
-**En ligne :** _bientôt_
+**En ligne :** [qandil-mariages.vercel.app](https://qandil-mariages.vercel.app/)
 
 ## Ce qu'il y a dedans
 
