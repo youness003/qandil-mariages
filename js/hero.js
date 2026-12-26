@@ -11,6 +11,7 @@
   var heroP = 0, tTarget = 0, tShow = 0, lastNow = 0;
   var renderer = null, dirty = true, drawnT = -1;
   var introDone = false, revealOver = false, afterReveal = null, litReady = false;
+  var warmed = false, onWarm = null;
 
   /* ═════════ 5.1 Volets ═════════ */
   function easeIO(x) { return 0.5 - 0.5 * Math.cos(Math.PI * x); }
@@ -49,7 +50,9 @@
         else setTimeout(function () { cv.remove(); revealOver = true; }, 100);
       })(t0);
     }
-    function onFirst() { setTimeout(start, 150); }
+    function onFirst() {
+      setTimeout(function () { if (warmed) start(); else onWarm = start; }, 150);
+    }
     if (sketch.complete && sketch.naturalWidth) onFirst();
     else sketch.addEventListener('load', onFirst, { once: true });
     setTimeout(start, 2500);
@@ -404,11 +407,17 @@
     w.setAttribute('aria-hidden', 'true');
     w.classList.add('warm');
     elA.after(w);
-    var cs = w.querySelectorAll('.ch, .copy-p');
-    [].forEach.call(cs, function (c, i) {
-      c.animate([{ opacity: 0, filter: 'blur(8px)' }, { opacity: 1, filter: 'blur(0px)' }], { duration: 110, delay: (i % 6) * 6, fill: 'both' });
+    // Tous les rayons d'un coup : chaque taille de flou a son propre shader.
+    [].forEach.call(w.querySelectorAll('.ch'), function (c, i) {
+      c.style.cssText = 'transition:none;opacity:.5;filter:blur(' + (((i % 24) + 1) / 3).toFixed(2) + 'px)';
     });
-    setTimeout(function () { w.remove(); }, 145);
+    // On compte des images réellement affichées : un minuteur peut expirer trop tôt.
+    var n = 0;
+    (function wait() {
+      if (++n < 5) { requestAnimationFrame(wait); return; }
+      w.remove(); warmed = true;
+      if (onWarm) onWarm();
+    })();
   }
 
   /* Une copie = un ou plusieurs calques identiques joués ensemble. */
