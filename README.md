@@ -44,7 +44,9 @@ Le fichier `hero.mp4` n'est pas fourni. S'il manque, ou si le navigateur n'a pas
 
 ## Images
 
-Les visuels sont générés par IA. `hero-sketch` et `hero-lit` doivent garder exactement le même cadrage : ils sont fondus pixel à pixel. `process-1`, `process-2`, `process-3` et `band` sont pour l'instant des aplats provisoires, à remplacer sous le même nom.
+Le hero, la galerie, `process-4` et `band` viennent d'images générées par IA. `process-1`, `process-2` et `process-3` sont des photos libres d'Unsplash, recadrées et réétalonnées. Auteurs, liens et licences : [CREDITS.md](CREDITS.md).
+
+`hero-sketch` et `hero-lit` doivent garder exactement le même cadrage : ils sont fondus pixel à pixel.
 
 ## Crédits
 

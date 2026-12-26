@@ -399,22 +399,28 @@
     });
   }
 
-  /* Le premier blur() oblige le GPU à compiler ses shaders (50 à 150 ms).
-     On le joue une fois sous les volets fermés, pour que l'ouverture reste fluide. */
+  /* Le GPU compile un shader par rayon de flou, au premier usage (50 à 150 ms).
+     On les joue tous une fois sous les volets fermés, pour que l'ouverture reste
+     fluide. will-change est indispensable : les lettres animées passent par des
+     calques du compositeur, qui ont leurs propres shaders. */
   function warmBlur() {
-    var w = elA.cloneNode(true);
+    var FRAMES = 12, MAX = 8;                          // 8 px : le flou de départ des lettres
+    var w = elA.cloneNode(true), n = 0;
     w.removeAttribute('id');
     w.setAttribute('aria-hidden', 'true');
     w.classList.add('warm');
     elA.after(w);
-    // Tous les rayons d'un coup : chaque taille de flou a son propre shader.
-    [].forEach.call(w.querySelectorAll('.ch'), function (c, i) {
-      c.style.cssText = 'transition:none;opacity:.5;filter:blur(' + (((i % 24) + 1) / 3).toFixed(2) + 'px)';
-    });
+    var ch = [].slice.call(w.querySelectorAll('.ch')), total = ch.length * FRAMES;
     // On compte des images réellement affichées : un minuteur peut expirer trop tôt.
-    var n = 0;
     (function wait() {
-      if (++n < 5) { requestAnimationFrame(wait); return; }
+      if (n < FRAMES) {
+        ch.forEach(function (c, i) {
+          c.style.cssText = 'transition:none;will-change:filter,opacity;opacity:.5;filter:blur(' + (MAX * (i * FRAMES + n + 1) / total).toFixed(3) + 'px)';
+        });
+        n++;
+        requestAnimationFrame(wait);
+        return;
+      }
       w.remove(); warmed = true;
       if (onWarm) onWarm();
     })();
